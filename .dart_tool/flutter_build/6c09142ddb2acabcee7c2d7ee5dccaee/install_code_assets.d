@@ -1,0 +1,1 @@
+ /Users/gregoriusaldibagaskoro/Documents/trae_projects/mnc\ test/mnc_test_app/.dart_tool/flutter_build/6c09142ddb2acabcee7c2d7ee5dccaee/native_assets.json: 
